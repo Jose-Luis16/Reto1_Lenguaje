@@ -8,7 +8,7 @@ html, body {
 .destinos{
     display: grid;
     grid-template-columns: 200px 2fr;
-    gap: 450px;
+    gap: 50px 550px;
     margin-top: 16px;
     margin-left: 60px;
     align-content: center;
@@ -32,7 +32,7 @@ html, body {
     border: 1px;
     border-radius: 20px;
     width: 600px;
-    width: 600px;
+    height: 400px;
     text-align: center;
     margin-top: 10px;
 }
@@ -46,11 +46,12 @@ html, body {
 
 .descripcion{
     color: black;
-
 }
 
-
-
+@media (max-width: 768px) {
+    height: auto;
+    padding: 10px;
+}
 
 
 
