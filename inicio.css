@@ -1,0 +1,65 @@
+/*estilos inicio*/
+.inicio-fondo{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: darkslategray;
+}
+
+.item-inicio{
+    color: white;
+    align-items: start;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+
+.item-aventura{
+    background-color: lightgrey ;
+    color: darkorange;
+    margin-left: 60px;
+    border: 1px;
+    border-radius: 10px;
+    max-width: 200px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.item-destinos{
+
+}
+
+.item-texto{
+    color: white;
+    margin-left: 60px;
+    margin-top: 5px;
+}
+
+.item-destinos{
+    display: flex;
+    background-color: whitesmoke;
+    border-radius: 15px;
+    align-items: center;
+    margin-left: 60px;
+    max-width: 200px;
+    place-items: center;
+    max-height: 100px;
+}
+
+.descubrir-destinos{
+    color: darkgreen;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.foto {
+    margin-top: 40px;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
