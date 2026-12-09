@@ -129,3 +129,30 @@
     }
 
 }
+
+@media (max-width: 768px) {
+    .encabezado-contenedor,
+    .margen,
+    .tituloApartados,
+    .subtituloApartados,
+    .menu,
+    .parrafo,
+    .titulo-encabezado,
+    .subtitulo-encabezado,
+    .madrid,
+    .imagen,
+    .imagenEpoca,
+    .imagenClima,
+    .imagenRutas,
+    .imagenAlojamientos,
+    .separacion {
+        width: 100%;
+        height: auto;
+        font-size: 1em;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
