@@ -1,0 +1,80 @@
+.margen {
+    margin: 20px;
+    background-color: #F5F3EE;
+}
+
+.encabezado-contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 125px;
+    width: 100%;
+    background-color: darkslategray;
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+.titulo-encabezado {
+    color: white;
+    font-size: 1.5em;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.subtituloApartados {
+    color: rgb(255, 255, 255);
+    font-family: Georgia, serif;
+    font-size: 1.2em;
+    text-align: left;
+}
+
+.columnas{
+    display: grid;
+    grid-template-columns: 200px 2fr;
+    gap: 50px 550px;
+    margin-top: 16px;
+    margin-left: 60px;
+    align-content: center;
+}
+
+.formulario{
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 200px;
+
+}
+
+.etiqueta{
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-bottom: 20px;
+    color: darkslategray;
+}
+
+.imagen{
+    margin: 20px;
+    margin-top: 10px;
+    border-radius: 20px;
+    max-width: 80%;
+}
+
+.columna-izquierda{
+    align-content: center;
+}
+
+.resumen{
+    font-weight: bold;
+    max-width: 80%;
+    color: darkslategray;
+    margin-left: 25px;
+}

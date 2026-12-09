@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Un viaje a Estocolmo">
+    <meta name="author" content="Juan Leon Jose Luis Sierra">
+    <link rel="stylesheet" href="reservas.css">
+    <title>Viajes JJ</title>
+</head>
+<body class="margen">
+    <div class="encabezado-contenedor">
+        <div class="titulo-encabezado">GUIA DE VIAJES</div>
+        <div class="menu">
+            <a href="inicio.html" class="subtituloApartados">Inicio</a>
+            <a href="destinos.html" class="subtituloApartados">Destinos</a>
+        </div>
+    </div>
+    <div class="columnas">
+        <div class = "columna-izquierda">
+            <div class="formulario">
+                <label class ="etiqueta">Detino</label>
+                <select name ="destino" required>
+                    <option value ="">Seleccione una ciudad</option>
+                    <option value ="Madrid">Madrid</option>
+                    <option value ="Miami">Miami</option>
+                    <option value ="Roma">Roma</option>
+                    <option value ="Estocolmo">Estocolmo</option>
+                    <option value ="Londres">Londres</option>
+                </select>
+            </div>
+
+            <div class="formulario">
+                <label class ="etiqueta">Fecha de entrada</label>
+                <input type="date" required>
+            </div>
+
+            <div class="formulario">
+                <label class ="etiqueta">Numero de dias</label>
+                <select name ="Numero de dias" required>
+                    <option value ="">Seleccione una cantidad de dias</option>
+                    <option value ="3">3</option>
+                    <option value ="5">5</option>
+                </select>
+            </div>
+
+            <div class = "formulario">
+                <label class ="etiqueta">Numero de viajeros</label>
+                <input type="number" required>
+            </div>
+
+            <div class="formulario">
+                <label class ="etiqueta">Itinerario</label>
+                <select name ="Itinerario" required>
+                    <option value ="">Elige si quieres o no itinerario</option>
+                    <option value ="NO">NO</option>
+                    <option value ="De 3 dias">De 3 dias</option>
+                    <option value ="De 5 dias">De 5 dias</option>
+                </select>
+            </div>
+
+            <div class = "formulario">
+                <label class ="etiqueta">Nombre completo</label>
+                <input type="text" required>
+            </div>
+
+            <div class = "formulario">
+                <label class ="etiqueta">Correo de contacto</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div>
+            <img class = "imagen" src = "https://mundo-nomada.com/wp-content/uploads/2025/05/Maya-Bay-1024x846.webp">
+            <p class = "resumen">Todas nuestras reservas incluyen recomendaciones personalizadas de rutas históricas,
+                culturales y gastronómicas, además de asistencia durante toda tu estancia.</p>
+        </div>
+    </div>
+</body>
+</html>
