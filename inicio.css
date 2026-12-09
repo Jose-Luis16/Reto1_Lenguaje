@@ -66,3 +66,53 @@
     height: 140px;
     border-radius: 50%;
 }
+
+@media (max-width: 768px) {
+    .inicio-fondo {
+        position: static;
+        height: auto;
+        min-height: 100vh;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .item-inicio,
+    .item-aventura,
+    .item-texto,
+    .item-destinos {
+        margin-left: 0;
+    }
+
+    .item-inicio {
+        font-size: 1.1rem;
+    }
+
+    .foto {
+        height: 250px;
+        margin-top: 25px;
+    }
+
+    .foto-encabezado {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .inicio-fondo {
+        position: static;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .item-inicio,
+    .item-aventura,
+    .item-texto,
+    .item-destinos {
+        margin-left: 80px;
+    }
+
+    .foto {
+        height: 500px;
+    }
+}
