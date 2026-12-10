@@ -5,6 +5,7 @@
 }
 
 .tituloApartados {
+    order: revert-layer;
     color: darkslategray;
     font-family: Georgia, serif;
     font-size: 1.5em;
@@ -16,6 +17,7 @@
     font-family: Georgia, serif;
     font-size: 1.2em;
     text-align: left;
+    align-items: flex-end;
 }
 
 .menu {
@@ -25,10 +27,12 @@
 }
 
 .parrafo {
+    order: 1;
     color: #333F3F;
     font-family: Georgia, serif;
     font-size: 1.2em;
     text-align: justify;
+    align-items: flex-end;
 }
 .titulo-encabezado {
     color: white;
@@ -52,6 +56,8 @@
     object-fit: cover;
     border-radius: 10px;
     display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
 .imagenEpoca {
     width: 100%;
@@ -67,6 +73,8 @@
     object-fit: cover;
     border-radius: 10px;
     display: block;
+    align-items: flex-start;
+
 }
 
 .imagenRutas {
@@ -105,6 +113,7 @@
     background-color: darkslategray;
     padding: 15px 20px;
     box-sizing: border-box;
+    align-items: center;
 }
 
 @media (max-width: 768px) {
